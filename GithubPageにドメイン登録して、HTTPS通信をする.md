@@ -26,3 +26,6 @@ github.ioはデフォルトのドメインでアクセスする分にはHTTPSに
 
 TODO
 **時間がかかるのかわからないが、うまく設定できていない**
+
+どうやらHTTPSの反映までに最大24時間かかるらしい。
+[Configuring CloudFlare’s Universal SSL](https://www.benburwell.com/posts/configuring-cloudflare-universal-ssl/)
