@@ -7,7 +7,7 @@
 
 github.ioはデフォルトのドメインでアクセスする分にはHTTPSに対応しているが、ドメインを変更すると、HTTPSが使用できなくなる。
 
-今回は、github.ioでサイトを公開するにあたって、ドメイン(www.3a-classic.com)を登録したいので、3rd partyを使用してHTTPSを実現する。
+今回は、github.ioでサイトを公開するにあたって、ドメイン (www.3a-classic.com) を登録したいので、3rd partyを使用してHTTPSを実現する。
 
 構成としては以下のような感じになるようです。
 
