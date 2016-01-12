@@ -7,7 +7,7 @@
 
 github.ioはデフォルトのドメインでアクセスする分にはHTTPSに対応しているが、ドメインを変更すると、HTTPSが使用できなくなる。
 
-今回は、github.ioでサイトを公開するにあたって、ドメイン (www.3a-classic.com) を登録したいので、3rd partyを使用してHTTPSを実現する。
+今回は、github.ioでサイトを公開するにあたって、ドメイン (3a-classic.com) を登録したいので、3rd partyを使用してHTTPSを実現する。
 
 構成としては以下のような感じになるようです。
 
@@ -19,20 +19,24 @@ github.ioはデフォルトのドメインでアクセスする分にはHTTPSに
 [公式ページ](https://www.cloudflare.com/)
 
 * githubのページに「[CNAME](https://github.com/3a-classic/3a-classic.github.io/blob/master/CNAME)」 ファイルを登録する（ファイルの中身は、`www.3a-classic.com`）
-CNAMEのファイルはgithubpageとして利用する全リポジトリに登録する。
+CNAMEのファイルは 親リポジトリのみに登録する。（今回の場合は`3a-classic.github.io`）
 
 * 作成されたNSサーバ2つをRoute53に登録する。
-rootドメインに登録しないといけないようだった。（subdomainだけだとうまいこと動かなかった）
+CloudFlareと連携する場合、rootドメインを登録しないといけないようだった。（sub domainだけだとうまいこと動かなかった）
 
 * `192.30.252.154`と`192.30.252.153`をCloud FlareのDNSにAレコードとして登録する。
 
+* `https`の設定を`flexible`にする。
+`flexible`とは`3a-classic -https-> cloudflare -http-> github.io`という構成であり、githubpageはこの設定しか受け付けていない。
 
+* `http`でのアクセスを強制的に`https`に変更するために、ruleを設定する。
 
-どうやらHTTPSの反映までに最大24時間かかるらしい。
 [Configuring CloudFlare’s Universal SSL](https://www.benburwell.com/posts/configuring-cloudflare-universal-ssl/)
 
 
 ## Route53
+
+`3a-classic.com`のレコードを編集する。
 
 * NSレコード変更前
 
