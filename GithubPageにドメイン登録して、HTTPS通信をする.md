@@ -18,7 +18,7 @@ github.ioはデフォルトのドメインでアクセスする分にはHTTPSに
 参考
 [公式ページ](https://www.cloudflare.com/)
 
-* githubのページに「[CNAME](https://github.com/3a-classic/3a-classic.github.io/blob/master/CNAME)」 ファイルを登録する（ファイルの中身は、domain_name）
+* githubのページに「[CNAME](https://github.com/3a-classic/3a-classic.github.io/blob/master/CNAME)」 ファイルを登録する（ファイルの中身は、`www.3a-classic.com`）
 
 * 作成されたNSサーバ2つをRoute53に登録する。
 
@@ -29,3 +29,15 @@ TODO
 
 どうやらHTTPSの反映までに最大24時間かかるらしい。
 [Configuring CloudFlare’s Universal SSL](https://www.benburwell.com/posts/configuring-cloudflare-universal-ssl/)
+
+
+## Route53
+
+* NSレコード変更前
+
+```
+ns-715.awsdns-25.net. 
+ns-345.awsdns-43.com. 
+ns-1072.awsdns-06.org. 
+ns-2030.awsdns-61.co.uk.
+```
