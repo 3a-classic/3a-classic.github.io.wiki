@@ -19,7 +19,7 @@ github.ioはデフォルトのドメインでアクセスする分にはHTTPSに
 [公式ページ](https://www.cloudflare.com/)
 
 * githubのページに「[CNAME](https://github.com/3a-classic/3a-classic.github.io/blob/master/CNAME)」 ファイルを登録する（ファイルの中身は、`www.3a-classic.com`）
-CNAMEのファイルは 親リポジトリのみに登録する。（今回の場合は`3a-classic.github.io`）
+CNAMEのファイルは 親リポジトリのみに登録する。（今回の場合は`3a-classic.github.io`のRoot配下）
 
 * 作成されたNSサーバ2つをRoute53に登録する。
 CloudFlareと連携する場合、rootドメインを登録しないといけないようだった。（sub domainだけだとうまいこと動かなかった）
