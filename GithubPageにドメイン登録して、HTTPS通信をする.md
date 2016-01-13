@@ -13,13 +13,17 @@ github.ioはデフォルトのドメインでアクセスする分にはHTTPSに
 
 [domain] -https-> cloudflare -http-> github.io
 
+## Github Pages
+
+* githubのページに「[CNAME](https://github.com/3a-classic/3a-classic.github.io/blob/master/CNAME)」 ファイルを登録する（ファイルの中身は、`www.3a-classic.com`）
+CNAMEのファイルは 親リポジトリのみに登録する。（今回の場合は`3a-classic.github.io`のRoot配下）
+
+* 上記の設定を行うと、`3a-classic.com`は、`www.3a-classic.com`にリダイレクトされる。
+
 ## Cloud Flare
 
 参考
 [公式ページ](https://www.cloudflare.com/)
-
-* githubのページに「[CNAME](https://github.com/3a-classic/3a-classic.github.io/blob/master/CNAME)」 ファイルを登録する（ファイルの中身は、`www.3a-classic.com`）
-CNAMEのファイルは 親リポジトリのみに登録する。（今回の場合は`3a-classic.github.io`のRoot配下）
 
 * 作成されたNSサーバ2つをRoute53に登録する。
 CloudFlareと連携する場合、rootドメインを登録しないといけないようだった。（sub domainだけだとうまいこと動かなかった）
@@ -27,7 +31,7 @@ CloudFlareと連携する場合、rootドメインを登録しないといけな
 * `192.30.252.154`と`192.30.252.153`をCloud FlareのDNSにAレコードとして登録する。
 
 * `https`の設定を`flexible`にする。
-`flexible`とは`3a-classic -https-> cloudflare -http-> github.io`という構成であり、githubpageはこの設定しか受け付けていない。
+`flexible`とは`3a-classic -https-> cloudflare -http-> github.io`という構成であり、githubpagesはこの設定しか受け付けていない。
 
 * `http`でのアクセスを強制的に`https`に変更するために、ruleを設定する。
 
