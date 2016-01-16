@@ -56,3 +56,7 @@ ns-2030.awsdns-61.co.uk.
 nick.ns.cloudflare.com.
 pola.ns.cloudflare.com.
 ```
+
+**注意点**
+
+Gihub pagesはクロスドメインで POSTができない。
