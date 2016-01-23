@@ -2,7 +2,7 @@
 
 ## Hugo設定
 
-(HUGO)[https://gohugo.io/]
+[HUGO](https://gohugo.io/)
 
 * install
 
@@ -24,7 +24,7 @@ $ hugo new site [path/to/site]
 
 * テーマ持ってくる
 
-(HUGO THEME)[http://themes.gohugo.io/]
+[HUGO THEME](http://themes.gohugo.io/)
 
 上記のサイトからいい感じのテンプレを選んぶ
 
@@ -32,7 +32,7 @@ $ hugo new site [path/to/site]
 $ git submodule add [templete repository] [path/to/theme/name]
 ```
 
-(creative)[https://github.com/digitalcraftsman/hugo-creative-theme] 使いたいときは`git submodule add https://github.com/digitalcraftsman/hugo-creative-theme theme/creative`
+[creative](https://github.com/digitalcraftsman/hugo-creative-theme) 使いたいときは`git submodule add https://github.com/digitalcraftsman/hugo-creative-theme theme/creative`
 
 でも公式のリポジトリを登録すると、編集ができないので、編集したいなら一度forkして自分のリポジトリに登録してからやるといい
 
