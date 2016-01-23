@@ -1,6 +1,6 @@
 # Hugoでサイト構築してcircleciでdeploy
 
-# Hugo設定
+## Hugo設定
 
 (HUGO)[https://gohugo.io/]
 
